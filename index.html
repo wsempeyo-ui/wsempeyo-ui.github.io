@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winshel | Cybersecurity Student</title>
+<style>
+:root{--bg:#070a1c;--bg2:#101a45;--card:rgba(20,30,75,.65);--line:rgba(120,150,255,.25);--text:#eef1ff;--muted:#a9b3dd;--glow:#ffe81a;--accent:#5ee0ff}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--text);background:radial-gradient(ellipse at 50% 100%,var(--bg2),var(--bg) 70%) fixed;line-height:1.6}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:12px;background:rgba(7,10,28,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav a{color:var(--text);text-decoration:none;padding:6px 16px;border-radius:20px;transition:.2s}
+nav a:hover,nav a.on{background:var(--glow);color:#151500;box-shadow:0 0 14px rgba(255,232,26,.5)}
+section{max-width:860px;margin:0 auto;padding:64px 20px;text-align:center}
+h1,h2{margin:0 0 14px;color:var(--glow);text-shadow:0 0 18px rgba(255,232,26,.65)}
+h1{font-size:clamp(2.2rem,8vw,3.6rem)}
+h2{font-size:clamp(1.8rem,6vw,2.4rem)}
+.type{min-height:1.7em;font-size:1.15rem;color:var(--accent)}
+.type::after{content:"|";animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+p{color:var(--muted);max-width:60ch;margin:0 auto 12px}
+.btn{display:inline-block;margin:10px 6px 0;padding:10px 22px;border-radius:24px;border:1px solid var(--glow);color:var(--glow);text-decoration:none;transition:.2s}
+.btn.fill,.btn:hover{background:var(--glow);color:#151500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px;text-align:left}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;font-size:.92rem}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.12);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--glow))}
+.tag{display:inline-block;margin:10px 6px 0 0;font-size:.78rem;padding:2px 10px;border-radius:12px;border:1px solid var(--line);color:var(--accent)}
+.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.badges span{padding:8px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+footer{text-align:center;padding:28px 20px;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+footer a{color:var(--accent);margin:0 8px}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home" class="on">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="home" style="padding-top:90px">
+  <h1>Hi, I'm Winshel</h1>
+  <div class="type" id="type"></div>
+  <p>I'm a student learning cybersecurity, programming and web development. I love learning new technology and building new things.</p>
+  <a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I'm studying cybersecurity and practising on a Kali Linux setup. My goal is a junior security analyst role, so I spend my time on labs, small Python tools and write-ups of what I learn.</p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>HTML: Web Development</h3><p>Building and styling pages.</p><div class="bar"><i style="width:70%"></i></div></div>
+    <div class="card"><h3>Python: Programming</h3><p>Scripts and small tools.</p><div class="bar"><i style="width:60%"></i></div></div>
+    <div class="card"><h3>Cybersecurity: Learning</h3><p>Labs, CTFs and fundamentals.</p><div class="bar"><i style="width:45%"></i></div></div>
+    <div class="card"><h3>Linux: Kali Linux</h3><p>Command line and security tools.</p><div class="bar"><i style="width:55%"></i></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>My portfolio website</h3><p>The site you're looking at, built with HTML and CSS.</p><span class="tag">HTML</span><span class="tag">CSS</span></div>
+    <div class="card"><h3>Python password checker</h3><p>Tests how strong a password is.</p><span class="tag">Python</span></div>
+    <div class="card"><h3>TryHackMe write-up</h3><p>Notes on a room I completed.</p><span class="tag">Cybersecurity</span></div>
+  </div>
+</section>
+
+<section id="certs">
+  <h2>Courses and certifications</h2>
+  <div class="badges"><span>TryHackMe</span><span>Google Cybersecurity</span><span>CompTIA Security+ (planned)</span></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Want to chat, collaborate or give feedback? Reach out.</p>
+  <a class="btn fill" href="mailto:wsempeyo@gmail.com">Email me</a><a class="btn" href="#">GitHub</a><a class="btn" href="#">LinkedIn</a>
+</section>
+
+<footer>© 2026 Winshel. <a href="#">GitHub</a><a href="#">LinkedIn</a></footer>
+
+<script>
+var lines=["Cybersecurity student","Python learner","Kali Linux explorer","Web builder"],li=0,ci=0,del=false,el=document.getElementById("type");
+function tick(){var t=lines[li];ci+=del?-1:1;el.textContent=t.slice(0,ci);
+ if(!del&&ci===t.length){del=true;return setTimeout(tick,1400)}
+ if(del&&ci===0){del=false;li=(li+1)%lines.length}
+ setTimeout(tick,del?40:80)}
+tick();
+var links=document.querySelectorAll("nav a");
+window.addEventListener("scroll",function(){var cur="home";document.querySelectorAll("section[id]").forEach(function(s){if(s.getBoundingClientRect().top<120)cur=s.id});
+ links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)})});
+</script>
+</body>
+</html>
